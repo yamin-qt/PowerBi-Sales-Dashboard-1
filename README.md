@@ -1,6 +1,7 @@
 # 📈 Sales Performance Dashboard — Power BI
 
-Interactive sales analytics dashboard built with Power Query, DAX, and Power BI's visualization engine — turning complex sales data into clear business decisions.
+![Power BI](https://img.shields.io/badge/Tool-Power%20BI-F2C811?style=for-the-badge&logo=powerbi)
+![Status](https://img.shields.io/badge/Status-Completed-brightgreen?style=for-the-badge)
 
 ---
 
